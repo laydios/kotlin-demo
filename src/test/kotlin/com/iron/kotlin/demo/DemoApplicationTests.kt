@@ -13,30 +13,16 @@ class DemoApplicationTests {
 
 	@Test
 	fun lotto() {
-		repeat((0 .. 4).count()) {
-			val lottoBall = mutableListOf<Int>()
-			(1 .. 45).forEach { lottoBall.add(it) }
-
-			val winBall = mutableListOf<Int>()
-			repeat((0..5).count()) {
-				val winIndex = Random.nextInt(lottoBall.size)
-				winBall.add(lottoBall[winIndex])
-				lottoBall.removeAt(winIndex)
-			}
-
-			winBall.sort()
+		repeat(5) {
+			val winBall = (1..45).shuffled().take(6).sorted()
 			println(winBall)
 		}
 	}
 
 	@Test
 	fun pension() {
-		repeat((0 .. 4).count()) {
-			val winNumber = mutableListOf<Int>()
-			repeat((0..5).count()) {
-				winNumber.add(Random.nextInt(10))
-			}
-
+		repeat(5) {
+			val winNumber = List(6) { Random.nextInt(10) }
 			println(winNumber)
 		}
 	}
