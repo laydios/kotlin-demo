@@ -16,7 +16,3 @@ The project is a Kotlin Spring Boot application (v2.5.5) using WebFlux for react
 - **Logging**: Kotlin-logging (SLF4J wrapper)
 - **AWS Integration**: AWS SDK for STS and SQS (via `SqsSubscriber` and `SqsEventSubscribeService`)
 - **JDK**: Java 25
-
-## Common Packages
-- `com.iron.kotlin.demo.common`: Components and enums shared across multiple application areas.
-- `com.iron.kotlin.demo.common.httpclient`: Shared configuration exposing a Spring-managed `WebClient` for outbound HTTP communication. Services own request construction and response/error handling.
