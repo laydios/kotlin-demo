@@ -10,7 +10,7 @@ The project is a Kotlin Spring Boot application (v2.5.5) using WebFlux for react
 - `com.iron.kotlin.demo.subscribe`: Components for handling SQS event subscriptions.
 
 ## Key Technical Stack
-- **Language**: Kotlin 2.0.21
+- **Language**: Kotlin 2.5.0
 - **Framework**: Spring Boot 4.2.0 (WebFlux)
 - **Documentation**: Swagger UI (`http://localhost:8080/swagger-ui/index.html`)
 - **Logging**: Kotlin-logging (SLF4J wrapper)
