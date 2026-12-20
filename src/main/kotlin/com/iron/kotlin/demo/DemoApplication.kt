@@ -9,7 +9,7 @@ class DemoApplication
 
 fun main(args: Array<String>) {
 	var context = runApplication<DemoApplication>(*args) {
-		setDefaultProperties(hashMapOf("spring.profiles.default" to "dev") as Map<String, Any>?)
+		setDefaultProperties(mutableMapOf<String, Any>("spring.profiles.default" to "dev"))
 	}
 	SpringApplication.exit(context)
 }
