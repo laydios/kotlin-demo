@@ -1,4 +1,4 @@
-FROM adoptopenjdk/openjdk11:alpine
+FROM amazoncorretto:25-alpine
 
 ENV JAR_NAME kotlin-demo
 ENV JAR_VERSION 0.0.1-SNAPSHOT

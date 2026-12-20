@@ -3,7 +3,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 plugins {
 	val kotlinVersion = "2.0.21"
 
-	id("org.springframework.boot") version "3.3.4"
+	id("org.springframework.boot") version "4.2.0"
 	id("io.spring.dependency-management") version "1.1.6"
 	kotlin("jvm") version "2.0.21"
 	kotlin("plugin.spring") version "2.0.21"
@@ -50,8 +50,7 @@ dependencies {
 	// db
 	runtimeOnly("com.mysql:mysql-connector-j")
 
-	implementation("io.springfox:springfox-boot-starter:3.0.0")
-	implementation("io.springfox:springfox-swagger-ui:3.0.0")
+	implementation("org.springdoc:springdoc-openapi-starter-webflux-ui:3.0.1")
 
 	// test
 	testImplementation("org.springframework.boot:spring-boot-starter-test") {
@@ -80,7 +79,7 @@ configurations.all {
 tasks.withType<KotlinCompile> {
 	kotlinOptions {
 		freeCompilerArgs = listOf("-Xjsr305=strict")
-		jvmTarget = "21"
+		jvmTarget = "25"
 	}
 }
 
@@ -89,7 +88,7 @@ tasks.withType<Test> {
 }
 
 tasks.withType<Wrapper> {
-	gradleVersion = "9.3.0"
+	gradleVersion = "9.9.4"
 }
 
 defaultTasks("bootRun")
